@@ -1,31 +1,31 @@
 # Data Analysis Portfolio
 
-Selected data analysis projects by **Bahaeldin Osman**: Python, SQL, and statistical analysis, with a focus on data quality and clearly explained results.
+A portfolio of two independent data projects, each in its own folder with its own README, dependencies, and sample data.
 
-> **Status:** This projects are added only when they can be shared without exposing client or patient data.
+| Project | Description | Stack |
+|---|---|---|
+| [`goalscorers-cleaning`](./goalscorers-cleaning) | Cleaning international football goalscorers data without losing any real goal. | Python, pandas |
+| [`bank-analysis`](./bank-analysis) | Star-schema banking model, KPI pipeline, and executive summary for a retail banking portfolio. | Python, pandas, SQLite, openpyxl, python-docx |
 
-## What You'll Find Here
+## Repository Rules
 
-Each project lives in its own folder and follows the same structure:
+- Each project is self-contained in its own folder.
+- Each project has its own `README.md` and `requirements.txt`.
+- **No real, sensitive, or licensed data is uploaded to this repository.**
+- `sample_data.csv` files are fictional and for demonstration only.
 
-| File / Folder | Purpose |
-|---|---|
-| `README.md` | Question → Data → Cleaning → Method → Result → Recommendation |
-| `analysis.ipynb` | Clean, commented notebook with the full analysis |
-| `data/` | Anonymized, synthetic, or public data only |
-| `figures/` | Key charts used in the analysis |
+## How to Run
 
-## Tools & Methods
+Open any project folder and follow its `README.md`:
 
-- **Python:** Pandas, NumPy, SciPy, Statsmodels, Scikit-learn
-- **SQL:** PostgreSQL
-- **Methods:** Hypothesis testing, regression, classification, outlier detection, data validation
+```bash
+cd goalscorers-cleaning
+pip install -r requirements.txt
+python clean_data.py --input sample_data.csv --output goalscorers_clean.csv
+```
 
-## Data & Privacy
-
-No real patient or client data is published here. Every dataset is anonymized, synthetic, or from a public source, and shared only with permission where required.
-
-## Contact
-
-📧 Bahaeldin.bahaa@gmail.com · [LinkedIn](https://linkedin.com/in/bahaeldin-osman-mohamed-5336b6378) · [GitHub](https://github.com/nice247)
-# data-analysis-portfolio
+```bash
+cd bank-analysis
+pip install -r requirements.txt
+python run_pipeline.py
+```
